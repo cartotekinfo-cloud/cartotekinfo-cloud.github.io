@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support · Cartotek</title>
+<style>
+/* Pages de Cartotek : lecture simple, dans la famille de l'app (système Apple, clair et sombre). */
+:root {
+  color-scheme: light dark;
+  --fond: #f2f2f7;
+  --surface: #ffffff;
+  --texte: #1c1c1e;
+  --secondaire: #5c5c62;
+  --accent: #0066d6;
+  --filet: #d8d8de;
+  --rayon: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #000000;
+    --surface: #1c1c1e;
+    --texte: #f2f2f7;
+    --secondaire: #a8a8ae;
+    --accent: #4da3ff;
+    --filet: #38383c;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+::selection { background: color-mix(in srgb, var(--accent) 28%, transparent); }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 1.25rem; }
+.marque { font-weight: 700; font-size: 1.1rem; color: var(--texte); text-decoration: none; }
+nav a { margin-left: 0.6rem; font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+nav a[aria-current="page"] { color: var(--secondaire); }
+main {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border-radius: var(--rayon);
+  padding: 1.75rem 1.5rem 2rem;
+}
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 1.25rem; text-wrap: balance; }
+.titre-accueil { font-size: 2.6rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.4rem; }
+p { margin: 0 0 0.9rem; max-width: 68ch; }
+.accroche { font-size: 1.15rem; margin-bottom: 0.3rem; }
+section + section { border-top: 1px solid var(--filet); margin-top: 1.25rem; padding-top: 1.25rem; }
+.contact { font-size: 1.2rem; font-weight: 600; margin: 0.5rem 0 1.75rem; }
+details { border-top: 1px solid var(--filet); padding: 0.8rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--filet); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 0.6rem 0 0.2rem; color: var(--secondaire); }
+footer { color: var(--secondaire); font-size: 0.85rem; padding-top: 1.25rem; padding-bottom: 2.5rem; }
+footer a { color: var(--secondaire); }
+</style>
+</head>
+<body>
+<header><a class="marque" href="../index.html">Cartotek</a><nav><a href="../fr/assistance.html" hreflang="fr">FR</a> <a href="../de/support.html" hreflang="de" aria-current="page">DE</a> <a href="../it/assistenza.html" hreflang="it">IT</a></nav></header>
+<main>
+<h1>Support</h1>
+<p>Eine Frage, ein Code, der an der Kasse nicht geht, eine Idee? Schreib uns:</p><p class="contact"><a href="mailto:sdavid66@gmail.com?subject=Cartotek">sdavid66@gmail.com</a></p><details><summary>Die Kasse liest den Code nicht.</summary><p>Erhöhe die Helligkeit (Einstellungen › Maximale Helligkeit an der Kasse) und halte den Bildschirm flach, 10–15 cm vor den Scanner. Wurde die Karte von Hand eingegeben, scanne lieber die Plastikkarte: Cartotek übernimmt dann genau ihren Codetyp.</p></details><details><summary>Wie füge ich alle Karten auf einmal hinzu?</summary><p>Tippe auf +, dann auf „Foto aufnehmen“. Lege die Karten mit sichtbarem Strichcode auf einen Tisch und fotografiere sie von oben. Prüfe das Geschäft jeder Karte und tippe auf „Hinzufügen“.</p></details><details><summary>Ich erhalte die Karte beim Ankommen nicht.</summary><p>Einstellungen › In der Nähe: „Beim Näherkommen benachrichtigen“ einschalten, dann den Standort „Immer“ und Mitteilungen erlauben. Im Auto schlägt Cartotek absichtlich nichts vor.</p></details><details><summary>Wie schütze ich die App mit Face ID?</summary><p>Lege auf dem Home-Bildschirm den Finger auf das Cartotek-Symbol und tippe auf „Face ID anfordern“.</p></details><details><summary>Wie kommen meine Karten auf ein neues iPhone?</summary><p>Sie sind Teil der iCloud-Sicherung des iPhone. Sonst: Einstellungen › Meine Karten exportieren und die Datei auf dem neuen iPhone öffnen (Einstellungen › Sicherung importieren).</p></details>
+</main>
+<footer><a href="datenschutz.html">Datenschutz</a> · <a href="support.html">Support</a> · Aktualisiert: 30. November 2026</footer>
+</body>
+</html>

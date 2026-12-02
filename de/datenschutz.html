@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutz · Cartotek</title>
+<style>
+/* Pages de Cartotek : lecture simple, dans la famille de l'app (système Apple, clair et sombre). */
+:root {
+  color-scheme: light dark;
+  --fond: #f2f2f7;
+  --surface: #ffffff;
+  --texte: #1c1c1e;
+  --secondaire: #5c5c62;
+  --accent: #0066d6;
+  --filet: #d8d8de;
+  --rayon: 16px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fond: #000000;
+    --surface: #1c1c1e;
+    --texte: #f2f2f7;
+    --secondaire: #a8a8ae;
+    --accent: #4da3ff;
+    --filet: #38383c;
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--fond);
+  color: var(--texte);
+  font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+}
+::selection { background: color-mix(in srgb, var(--accent) 28%, transparent); }
+a { color: var(--accent); text-underline-offset: 0.18em; }
+a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+header, main, footer { max-width: 44rem; margin: 0 auto; padding: 0 1.25rem; }
+header { display: flex; justify-content: space-between; align-items: center; padding-top: 1.25rem; }
+.marque { font-weight: 700; font-size: 1.1rem; color: var(--texte); text-decoration: none; }
+nav a { margin-left: 0.6rem; font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+nav a[aria-current="page"] { color: var(--secondaire); }
+main {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border-radius: var(--rayon);
+  padding: 1.75rem 1.5rem 2rem;
+}
+h1 { font-size: 2rem; line-height: 1.15; letter-spacing: -0.01em; margin: 0 0 1.25rem; text-wrap: balance; }
+.titre-accueil { font-size: 2.6rem; }
+h2 { font-size: 1.15rem; margin: 2rem 0 0.4rem; }
+p { margin: 0 0 0.9rem; max-width: 68ch; }
+.accroche { font-size: 1.15rem; margin-bottom: 0.3rem; }
+section + section { border-top: 1px solid var(--filet); margin-top: 1.25rem; padding-top: 1.25rem; }
+.contact { font-size: 1.2rem; font-weight: 600; margin: 0.5rem 0 1.75rem; }
+details { border-top: 1px solid var(--filet); padding: 0.8rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--filet); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: 0.6rem 0 0.2rem; color: var(--secondaire); }
+footer { color: var(--secondaire); font-size: 0.85rem; padding-top: 1.25rem; padding-bottom: 2.5rem; }
+footer a { color: var(--secondaire); }
+</style>
+</head>
+<body>
+<header><a class="marque" href="../index.html">Cartotek</a><nav><a href="../fr/confidentialite.html" hreflang="fr">FR</a> <a href="../de/datenschutz.html" hreflang="de" aria-current="page">DE</a> <a href="../it/privacy.html" hreflang="it">IT</a></nav></header>
+<main>
+<h1>Datenschutz</h1>
+<h2>Kurz gesagt</h2><p>Cartotek sammelt keine Personendaten. Kein Konto, keine Werbung, kein Tracking, keine Statistik-Tools. Deine Karten, Gutscheine, dein Standort und deine Bewegungen bleiben auf deinem iPhone und deiner Apple Watch.</p><h2>Was auf deinen Geräten bleibt</h2><p>Deine Karten (Nummer, Geschäft, Karteninhaber, Notiz, Fotos), deine Rabattgutscheine und Einstellungen werden nur auf dem iPhone gespeichert und über die Verbindung von Apple zwischen deinen Geräten auf deine Apple Watch kopiert. Sie sind Teil der iCloud-Sicherung des iPhone, wenn du sie aktiviert hast.</p><p>Die Sicherung, die du unter Einstellungen exportierst, ist eine Datei, die du selbst aufbewahrst oder teilst; Cartotek sendet sie nirgendwohin.</p><h2>Standort und Bewegung</h2><p>Wenn du „In der Nähe“ einschaltest, nutzt Cartotek deinen Standort, um die Karte des nahen Geschäfts zuoberst zu zeigen, und mit „Beim Näherkommen benachrichtigen“, um dir eine Mitteilung zu senden. Dabei erkennt der Bewegungssensor, dass du im Auto bist, damit du nicht gestört wirst.</p><p>Diese Berechnungen laufen auf dem Gerät, mit einer in der App enthaltenen Liste von Geschäften (Daten © OpenStreetMap-Mitwirkende). Standort und Bewegungen verlassen das Gerät nie und werden nicht gespeichert.</p><h2>Kamera und Fotos</h2><p>Die Kamera und die Fotos, die du wählst, dienen nur dazu, Strichcodes und Text von Karten und Gutscheinen zu lesen. Die Auswertung geschieht auf dem iPhone; Bilder werden nirgendwohin gesendet.</p><h2>Logos der Geschäfte</h2><p>Um das Logo eines Geschäfts anzuzeigen, lädt Cartotek das Symbol seiner Website oder fragt notfalls den Symboldienst von Google an. Übermittelt wird nur der Name der Website (zum Beispiel migros.ch), nie deine Karten oder dein Standort. Wie bei jeder Webseite erhalten diese Dienste die IP-Adresse des Geräts.</p><h2>Mitteilungen</h2><p>Mitteilungen (Geschäft in der Nähe, Gutschein läuft bald ab) werden auf dem iPhone vorbereitet und ausgelöst.</p><h2>Deine Rechte</h2><p>Du kannst jederzeit alles löschen: Einstellungen › Alle Karten löschen, oder indem du die App entfernst. Da Cartotek keine Daten über dich besitzt, gibt es nichts weiter anzufordern; bei Fragen schreib an sdavid66@gmail.com.</p><h2>Kinder</h2><p>Cartotek richtet sich nicht speziell an Kinder und sammelt keine Daten, auch nicht ihre.</p><h2>Änderungen</h2><p>Ändert sich diese Erklärung, wird die neue Fassung mit Datum auf dieser Seite veröffentlicht.</p>
+</main>
+<footer><a href="datenschutz.html">Datenschutz</a> · <a href="support.html">Support</a> · Aktualisiert: 30. November 2026</footer>
+</body>
+</html>
